@@ -17,6 +17,7 @@ My portfolio, designed and built from scratch.
 
 - **[Mambo3D](https://www.marcello.design/case-studies/mambo3d)**: designing and building a 3D web editor, its plugins and its website.
 - **[Smarkez](https://www.marcello.design/case-studies/smarkez)**: a macOS browser that brings web apps together in one window. A' Design Award.
+- **[Circle Clock](https://github.com/marcellostudio/circle-clock)**: a clock widget for iPhone. Analog by nature, digital by design.
 - **Technogym Coach**: an AI fitness assistant inside the Technogym app.
 - **api.video**: the default player for a video API platform.
 
